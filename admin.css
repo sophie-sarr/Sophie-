@@ -1,0 +1,69 @@
+/* CSS simple pour pages admin et affichage */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f6fb;
+  color: #222;
+  padding: 18px;
+}
+
+.admin-page {
+  max-width: 960px;
+  margin: 36px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.admin-page h1, .admin-page h2 {
+  margin: 0 0 14px 0;
+  color: #0b2a4a;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 14px 0 20px 0;
+}
+
+.admin-actions a {
+  text-decoration: none;
+}
+
+.admin-actions .btn {
+  display: inline-block;
+  padding: 10px 14px;
+  background: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.admin-actions .btn:hover { background: #0069d9; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.table th, .table td {
+  border: 1px solid #e6eaf0;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.table th {
+  background: #f6f9ff;
+  font-weight: 700;
+}
+
+.table tr:hover { background: #fbfcff; }
+
+@media (max-width: 640px) {
+  .admin-page { margin: 16px; padding: 12px; }
+  .admin-actions { gap: 8px; }
+}
